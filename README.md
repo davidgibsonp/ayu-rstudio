@@ -1,7 +1,8 @@
-# Ayu Rstudio
+# Ayu Rstudio, customized by Sean on 1/7/2026
 > An Rstudio version of [@dempfi](https://github.com/dempfi) simple [ayu sublime theme](https://github.com/dempfi/ayu).
-
 * Have yet to implement any ui components
+
+* Background is changed to more grey
 
 ### Install
 *Run in Rstudio*
@@ -18,16 +19,9 @@ install.packages("rstudioapi")
 library(rstudioapi)
 
 # mirage
-addTheme("https://raw.githubusercontent.com/davidgibsonp/ayu-rstudio/master/rstheme/ayu-mirage.rstheme",
+addTheme("https://github.com/seantran66/ayu-rstudio-custom-bg/blob/master/rstheme/custom-ayu-mirage.rstheme",
          apply = TRUE, force = TRUE)
 
-# light
-addTheme("https://raw.githubusercontent.com/davidgibsonp/ayu-rstudio/master/rstheme/ayu-light.rstheme",
-         apply = TRUE, force = TRUE)
-
-# dark
-addTheme("https://raw.githubusercontent.com/davidgibsonp/ayu-rstudio/master/rstheme/ayu-dark.rstheme",
-         apply = TRUE, force = TRUE)
 ```
 
 ### Screenshots
